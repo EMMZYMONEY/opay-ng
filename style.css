@@ -1,0 +1,112 @@
+body {
+  background-color: #121212;
+  color: #ffffff;
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+.top-bar {
+  background-color: #1f1f1f;
+}
+
+.balance-box {
+  background-color: #00b386;
+  color: #fff;
+  border-radius: 0 0 20px 20px;
+}
+
+.text-underline {
+  text-decoration: underline;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  filter: brightness(0) invert(1);
+}
+
+.icon-sm {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+}
+
+.transaction-card {
+  background-color: #1e1e1e;
+  padding: 10px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.quick-actions {
+  background-color: #1a1a1a;
+}
+
+.info-banner {
+  background-color: #2a2a2a;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.services .icon {
+  margin-bottom: 5px;
+}
+
+.bottom-nav {
+  background-color: #1f1f1f;
+  color: #ccc;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+.nav-item {
+  font-size: 0.9rem;
+}
+
+.nav-item.active {
+  color: #00b386;
+  font-weight: bold;
+}
+.instant-label {
+  background-color: #00382e;
+  color: #00b386;
+  font-size: 0.9rem;
+}
+
+.contact-card {
+  background-color: #1e1e1e;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+.btn-success {
+  background-color: #00b386;
+  border: none;
+}
+
+.form-control {
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #555;
+  color: #fff;
+  border-radius: 0;
+}
+
+.bg-purple {
+  background-color: #4b0082;
+  color: white;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+.tab-active {
+  color: #00b386;
+  font-weight: bold;
+  border-bottom: 2px solid #00b386;
+}
